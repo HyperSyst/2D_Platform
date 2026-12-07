@@ -1,0 +1,25 @@
+# Unity-generated files and local editor state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE workspace files and generated C# projects
+/.vs/
+/.vscode/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+*.user
+*.userprefs
+*.suo
+
+# OS metadata
+.DS_Store
+Thumbs.db
